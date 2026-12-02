@@ -305,8 +305,8 @@
             <div className="bg-[#1C2024]/90 border border-white/10 rounded-2xl p-4 shadow-xl backdrop-blur">
               <div className="flex items-center justify-between gap-2 mb-3">
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-widest text-emerald-400">Evaluación 4 · TIEL25</span>
-                  <h1 className="font-display text-lg font-extrabold text-white tracking-tight leading-tight">ReHilo · Defensa en vivo</h1>
+                  <span className="text-[10px] font-bold uppercase tracking-widest text-emerald-400">Evaluación 4</span>
+                  <h1 className="font-display text-lg font-extrabold text-white tracking-tight leading-tight">ReHilo · Mockup interactivo</h1>
                 </div>
                 <span className="text-[10px] px-2 py-0.5 rounded-full bg-white/10 text-stone-300 font-semibold">stock = 1</span>
               </div>
@@ -314,7 +314,7 @@
               {/* Defense Mode Switch */}
               <div className="p-3 rounded-xl bg-black/35 border border-white/10 flex items-center justify-between gap-3">
                 <div>
-                  <div className="text-xs font-bold text-white">Modo Defensa</div>
+                  <div className="text-xs font-bold text-white">Modo con etiquetas</div>
                   <div className="text-[11px] text-stone-400">Etiquetas R · M · S · N · D</div>
                 </div>
                 <button
@@ -1357,7 +1357,7 @@
                         Pago delegado bajo estándar <strong>PCI-DSS</strong> por <strong>{formatCLP(total)}</strong>. ReHilo nunca solicita ni almacena datos de tu tarjeta.
                       </p>
                       <div className="bg-cream border border-sand rounded-xl p-2.5 text-[11px] text-stone-500">
-                        Conexión cifrada TLS → Transbank Webpay Plus (simulación de defensa)
+                        Conexión cifrada TLS → Transbank Webpay Plus (simulación de mockup)
                       </div>
                       <button
                         type="button"
@@ -1486,7 +1486,7 @@
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-white/10 text-[11px] text-stone-400 leading-relaxed">
-                  <strong className="text-stone-200">Tip de defensa:</strong> Haz clic en una tarjeta para resaltar su componente dentro del teléfono, o apaga el <em>Modo Defensa</em> para mostrar la app 100% limpia.
+                  <strong className="text-stone-200">Tip del mockup:</strong> Haz clic en una tarjeta para resaltar su componente dentro del teléfono, o apaga el <em>Modo con etiquetas</em> para mostrar la app 100% limpia.
                 </div>
               </div>
             ) : (
@@ -1500,7 +1500,7 @@
                   onClick={() => setDefenseMode(true)}
                   className="mt-2 px-4 py-2 rounded-xl bg-olive text-white text-xs font-bold hover:bg-emerald-700 transition-colors"
                 >
-                  Reactivar Modo Defensa
+                  Activar modo con etiquetas
                 </button>
               </div>
             )}
